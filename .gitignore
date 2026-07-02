@@ -1,0 +1,11 @@
+# Global ignore for the whole project
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+node_modules/
+dist/
+.idea/
+.vscode/
+.dockerignore
